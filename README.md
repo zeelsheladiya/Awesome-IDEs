@@ -23,6 +23,7 @@ Welcome to **Awesome-IDEs**, a curated list of Integrated Development Environmen
 - [Game Development](#game-development)
 - [Embedded Systems](#embedded-systems)
 - [Version Control & Tools](#version-control--tools)
+- [Extensions](#extensions)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -261,6 +262,12 @@ While many general IDEs support these languages, the following are specialized o
 | <img src="Resources/Icons/lore.svg" alt="icon" width=15 height=15> **Lore** | a next-generation, open source version control system. | [Website](https://lore.org/) <br> [Github](https://github.com/EpicGames/lore) | `Mac` `Windows` `Linux` `API` | Free, Open-Source | `Hosting` `Collaboration` |
 | <img src="Resources/Icons/glim.png" alt="Glim icon" width=15 height=15> **Glim** | macOS file viewer with Git diff previews, staging/unstaging and local commits. | [Website](https://github.com/NeoPanic/Glim) <br> [Github](https://github.com/NeoPanic/Glim) | `Mac` | Free, Open-Source | `Git` `File-Viewer` `Rust` |
 | <img src="Resources/Icons/run_my_agents.png" alt="icon" width=15 height=15> **Run My Agents** | Claude Code plugin that warns an agent before it edits a file another session on the same computer changed in the last 10 minutes. | [Website](https://run-my-agents.flisk.si/) <br> [Github](https://github.com/flisk-sh/run-my-agents) | `Mac` `Linux` | Free, Open-Source | `Claude-Code` `Plugin` `Multi-Agent` |
+
+## Extensions
+
+| Name | Description | Links | System Support | Fees | Tags |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| <img src="Resources/Icons/rowslate.png" alt="icon" width=15 height=15> **RowSlate** | Zero-dependency VS Code & Cursor extension for opening multi-GB Parquet, SQLite (>250 MB), Excel (.xlsx), CSV & JSONL files locally with 1-click primary-key Visual Git Diff vs HEAD. | [Website](https://lukaslabs.top/rowslate) <br> [Github](https://github.com/oneguo-boop/rowslate) | `Mac` `Windows` `Linux` | Freemium | `VS-Code` `Cursor` `Git-Diff` `Parquet` `SQLite` |
 
 ## Contributing
 
