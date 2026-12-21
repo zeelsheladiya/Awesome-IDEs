@@ -248,7 +248,7 @@ While many general IDEs support these languages, the following are specialized o
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | <img src="Resources/Icons/PlatformIO.png" alt="icon" width=15 height=15> **PlatformIO** | Professional collaborative platform for embedded development. | [Website](https://platformio.org/) | `Plugin (VSCode, etc)` | Free, Open-Source | `IoT` `Embedded` |
 | <img src="Resources/Icons/avalonstudio.png" alt="icon" width=15 height=15> **AvalonStudio** | Cross platform IDE for Embedded C/C++ and .NET Core. | [Github](https://github.com/VitalElement/AvalonStudio) | `Mac` `Windows` `Linux` | Free, Open-Source | `.NET` `Embedded` |
-| <img src="Resources/Icons/ElectronIDE.png" alt="icon" width=15 height=15> **ElectronIDE** | Web based Arduino IDE. | [Github](https://github.com/joshmarinacci/ElectronIDE) | `Mac` `Windows` `Linux` `Web` | Free, Open-Source | `Arduino` |
+| **ElectronIDE** | Web based Arduino IDE. | [Github](https://github.com/joshmarinacci/ElectronIDE) | `Mac` `Windows` `Linux` `Web` | Free, Open-Source | `Arduino` |
 
 ## Version Control & Tools
 
