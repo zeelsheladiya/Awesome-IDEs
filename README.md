@@ -23,6 +23,7 @@ Welcome to **Awesome-IDEs**, a curated list of Integrated Development Environmen
 - [Game Development](#game-development)
 - [Embedded Systems](#embedded-systems)
 - [Version Control & Tools](#version-control--tools)
+- [Extensions](#extensions)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -64,8 +65,10 @@ These IDEs are built with Artificial Intelligence at their core or represent the
 | <img src="Resources/Icons/muxflow.png" alt="icon" width=15 height=15> **Muxflow** | A remote-first tmux IDE for coding agents (Claude Code, Codex, pi), with agent notifications on desktop and phone, voice replies, files and Git, on local and SSH hosts. | [Website](https://gal064.github.io/muxflow/) <br> [Github](https://github.com/gal064/muxflow) | `Mac` `Linux` `Android` | Free, Open-Source | `AI-Native` `Agent-Manager` `Rust` |
 | <img src="Resources/Icons/orchestrator.png" alt="icon" width=15 height=15> **Orchestrator** | Open-source desktop app that runs many AI coding agents (Claude Code, Codex, Cursor and more) in parallel, each in its own git worktree. An orchestrator agent splits the work and a board tracks every PR through CI and review. | [Website](https://orchestrator.inc) <br> [Github](https://github.com/OrchestratorInc/agent-orchestrator) | `Mac` `Windows` `Linux` `iOS` `Android` | Free, Open-Source | `AI-Native` `Agentic` `Multi-Agent` |
 | <img src="Resources/Icons/meldom.png" alt="icon" width=15 height=15> **Meldom** | Desktop app that runs your AI coding agents as one team: Claude Code, Codex, OpenCode and ACP agents work side by side on your own subscriptions, each chat in its own isolated workspace. You review changes before they land and answer waiting agents from the iPhone app or the Android beta. | [Website](https://meldom.com) | `Mac` `Windows` | Paid, Proprietary | `AI-Native` `Agent-Manager` `Multi-Agent` |
+| <img src="Resources/Icons/seele.png" alt="icon" width=15 height=15> **Seele for Desktop** | AI workspace for editing gameplay code and assets in local Unity, Unreal Engine and Godot projects. | [Website](https://www.seeles.ai/download) | `Mac` `Windows` | Freemium | `AI-Native` `Game Development` |
 | <img src="Resources/Icons/flisk_code.png" alt="icon" width=15 height=15> **Flisk Code** | A lean local coding agent that stays in one project folder, asks before it writes files or runs commands, and can undo file writes per task. Uses your own provider key or Claude sign-in. | [Website](https://code.flisk.si) <br> [Github](https://github.com/flisk-sh/code) | `Mac` `Linux` | Free, Open-Source | `AI-Native` `Agentic` `Local` |
 | <img src="Resources/Icons/clew.png" alt="icon" width=15 height=15> **Clew** | An open-source Integrated Understanding Environment (IUE) for reading, exploring, and understanding AI-generated and human-written code. | [Github](https://github.com/RutaTang/Clew) | `Mac` `Linux` | Free, Open-Source | `Code-Reading` `AI-Native` `Rust` |
+| <img src="Resources/Icons/superagent.png" alt="icon" width=15 height=15> **Superagent** | Desktop app that runs Claude Code, Codex and Antigravity agents in parallel, each in its own git worktree, with one chat that splits a job across them and a built-in browser the agents drive. | [Website](https://superagent.computer) <br> [Github](https://github.com/pungme/superagent-desktop) | `Mac` `Windows (Beta)` | Free, Open-Source | `Agentic` `Agent-Manager` |
 
 ## General Purpose IDEs
 
@@ -249,7 +252,7 @@ While many general IDEs support these languages, the following are specialized o
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | <img src="Resources/Icons/PlatformIO.png" alt="icon" width=15 height=15> **PlatformIO** | Professional collaborative platform for embedded development. | [Website](https://platformio.org/) | `Plugin (VSCode, etc)` | Free, Open-Source | `IoT` `Embedded` |
 | <img src="Resources/Icons/avalonstudio.png" alt="icon" width=15 height=15> **AvalonStudio** | Cross platform IDE for Embedded C/C++ and .NET Core. | [Github](https://github.com/VitalElement/AvalonStudio) | `Mac` `Windows` `Linux` | Free, Open-Source | `.NET` `Embedded` |
-| <img src="Resources/Icons/ElectronIDE.png" alt="icon" width=15 height=15> **ElectronIDE** | Web based Arduino IDE. | [Github](https://github.com/joshmarinacci/ElectronIDE) | `Mac` `Windows` `Linux` `Web` | Free, Open-Source | `Arduino` |
+| **ElectronIDE** | Web based Arduino IDE. | [Github](https://github.com/joshmarinacci/ElectronIDE) | `Mac` `Windows` `Linux` `Web` | Free, Open-Source | `Arduino` |
 
 ## Version Control & Tools
 
@@ -262,6 +265,12 @@ While many general IDEs support these languages, the following are specialized o
 | <img src="Resources/Icons/lore.svg" alt="icon" width=15 height=15> **Lore** | a next-generation, open source version control system. | [Website](https://lore.org/) <br> [Github](https://github.com/EpicGames/lore) | `Mac` `Windows` `Linux` `API` | Free, Open-Source | `Hosting` `Collaboration` |
 | <img src="Resources/Icons/glim.png" alt="Glim icon" width=15 height=15> **Glim** | macOS file viewer with Git diff previews, staging/unstaging and local commits. | [Website](https://github.com/NeoPanic/Glim) <br> [Github](https://github.com/NeoPanic/Glim) | `Mac` | Free, Open-Source | `Git` `File-Viewer` `Rust` |
 | <img src="Resources/Icons/run_my_agents.png" alt="icon" width=15 height=15> **Run My Agents** | Claude Code plugin that warns an agent before it edits a file another session on the same computer changed in the last 10 minutes. | [Website](https://run-my-agents.flisk.si/) <br> [Github](https://github.com/flisk-sh/run-my-agents) | `Mac` `Linux` | Free, Open-Source | `Claude-Code` `Plugin` `Multi-Agent` |
+
+## Extensions
+
+| Name | Description | Links | System Support | Fees | Tags |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| <img src="Resources/Icons/rowslate.png" alt="icon" width=15 height=15> **RowSlate** | Zero-dependency VS Code & Cursor extension for opening multi-GB Parquet, SQLite (>250 MB), Excel (.xlsx), CSV & JSONL files locally with 1-click primary-key Visual Git Diff vs HEAD. | [Website](https://lukaslabs.top/rowslate) <br> [Github](https://github.com/oneguo-boop/rowslate) | `Mac` `Windows` `Linux` | Freemium | `VS-Code` `Cursor` `Git-Diff` `Parquet` `SQLite` |
 
 ## Contributing
 
