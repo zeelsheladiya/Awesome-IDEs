@@ -184,7 +184,7 @@ While many general IDEs support these languages, the following are specialized o
 | <img src="Resources/Icons/aptana_studio.jpeg" alt="icon" width=15 height=15> **Aptana Studio** | Professional, open-source development tool for the open web. | [Github](https://github.com/aptana/studio3) | `Mac` `Windows` `Linux` | Free, Open-Source | `Web` `Eclipse` |
 | <img src="Resources/Icons/webuilder.png" alt="icon" width=15 height=15> **WeBuilder** | All-in-one web code editor for HTML, CSS, JavaScript, PHP, Ruby, Python, etc. | [Website](https://www.blumentals.net/webuilder/) | `Windows` | Paid | `All-in-One` |
 | <img src="Resources/Icons/Komodo_IDE.png" alt="icon" width=15 height=15> **Komodo IDE** | One IDE for all your languages (Python, PHP, Go, Perl, Tcl, Ruby, etc). | [Website](https://www.activestate.com/products/komodo-ide/) <br> [Github](https://github.com/ActiveState/OpenKomodoIDE) | `Mac` `Windows` `Linux` | Free (ActiveState) | `Polyglot` `Legacy` |
-| <img src="Resources/Icons/firebase_studio.png" alt="icon" width=15 height=15> **Firebase Studio** | Web-based toolset for Firebase development. | [Website](https://firebase.studio/) | `Web` | Free | `Firebase` |
+| <img src="Resources/Icons/firebase_studio.png" alt="icon" width=15 height=15> **Firebase Studio** | Google's web-based IDE. Closed to new users, and shuts down on 22 March 2027. | [Website](https://firebase.studio/) <br> [Migration guide](https://firebase.google.com/docs/studio/migrating-project) | `Web` | Free | `Firebase` |
 
 ## Mobile Development
 
@@ -266,6 +266,7 @@ While many general IDEs support these languages, the following are specialized o
 | <img src="Resources/Icons/lore.svg" alt="icon" width=15 height=15> **Lore** | a next-generation, open source version control system. | [Website](https://lore.org/) <br> [Github](https://github.com/EpicGames/lore) | `Mac` `Windows` `Linux` `API` | Free, Open-Source | `Hosting` `Collaboration` |
 | <img src="Resources/Icons/glim.png" alt="Glim icon" width=15 height=15> **Glim** | macOS file viewer with Git diff previews, staging/unstaging and local commits. | [Website](https://github.com/NeoPanic/Glim) <br> [Github](https://github.com/NeoPanic/Glim) | `Mac` | Free, Open-Source | `Git` `File-Viewer` `Rust` |
 | <img src="Resources/Icons/run_my_agents.png" alt="icon" width=15 height=15> **Run My Agents** | Claude Code plugin that warns an agent before it edits a file another session on the same computer changed in the last 10 minutes. | [Website](https://run-my-agents.flisk.si/) <br> [Github](https://github.com/flisk-sh/run-my-agents) | `Mac` `Linux` | Free, Open-Source | `Claude-Code` `Plugin` `Multi-Agent` |
+| **Studio project check** | Checks a project downloaded from Firebase Studio for closed AI models, known Next.js flaws, exposed keys and open database rules. | [Website](https://traqxsoftware.com/firebase-studio-shutdown) <br> [Github](https://github.com/traqx-factory/studio-project-check) | `Web` | Freemium | `Firebase` `Migration` |
 
 ## Extensions
 
