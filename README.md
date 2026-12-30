@@ -273,6 +273,7 @@ While many general IDEs support these languages, the following are specialized o
 | Name | Description | Links | System Support | Fees | Tags |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | <img src="Resources/Icons/rowslate.png" alt="icon" width=15 height=15> **RowSlate** | Zero-dependency VS Code & Cursor extension for opening multi-GB Parquet, SQLite (>250 MB), Excel (.xlsx), CSV & JSONL files locally with 1-click primary-key Visual Git Diff vs HEAD. | [Website](https://lukaslabs.top/rowslate) <br> [Github](https://github.com/oneguo-boop/rowslate) | `Mac` `Windows` `Linux` | Freemium | `VS-Code` `Cursor` `Git-Diff` `Parquet` `SQLite` |
+| <img src="Resources/Icons/automatio.png" alt="icon" width=15 height=15> **Automatio AI Agent** | VS Code extension that hands a task to an Automatio agent and opens the result in a tab; also reads pages, searches the web and takes screenshots. | [Website](https://marketplace.visualstudio.com/items?itemName=automatio.automatio) <br> [Github](https://github.com/automatio-co/automatio-vscode) | `Mac` `Windows` `Linux` | Freemium | `VS Code` `AI Agent` |
 
 ## Contributing
 
