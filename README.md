@@ -205,6 +205,7 @@ While many general IDEs support these languages, the following are specialized o
 | <img src="Resources/Icons/RStudio.png" alt="icon" width=50 height=15> **RStudio** | The premier IDE for R. Integrated tools for plotting, history, and workspace. | [Website](https://rstudio.com/) | `Mac` `Windows` `Linux` | Free, Open-Source | `R` `Statistics` |
 | <img src="Resources/Icons/dataspell.png" alt="icon" width=15 height=15> **DataSpell** | The IDE for Data Science by JetBrains. | [Website](https://www.jetbrains.com/dataspell/) | `Mac` `Windows` `Linux` | Paid | `Jupyter` `Python` |
 | <img src="Resources/Icons/zasper.svg" alt="icon" width=15 height=15> **Zasper** | AI-native IDE for Data Science. "Cursor for Data Science". | [Website](https://zasper.io) <br> [Github](https://github.com/zasper-io/zasper) | `Web` | Free (Preview) | `AI` `Notebooks` |
+| <img src="Resources/Icons/klinsql.png" alt="icon" width=15 height=15> **KlinSQL** | Free desktop SQL workbench for PostgreSQL, MySQL and SQLite. | [Website](https://s9ss.github.io/klinsql-releases/) | `Windows` | Free, Proprietary | `SQL` `Database` |
 
 ## Game Development
 
